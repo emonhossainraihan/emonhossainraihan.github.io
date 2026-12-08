@@ -24,4 +24,4 @@ I learned web scraping with [Md. Abu Taher](https://github.com/entrptaher), and 
 
 ## Get in touch
 
-For research conversations, teaching questions, or corrections to my notes, [email me](mailto:mdemon7475@gmail.com). You can also explore my [technical projects](/tech/) and [GitHub profile](https://github.com/emonhossainraihan).
+For research conversations, teaching questions, or corrections to my notes, [email me](mailto:emon.hossain@bracu.ac.bd). You can also explore my [technical projects](/tech/) and [GitHub profile](https://github.com/emonhossainraihan).

@@ -55,7 +55,7 @@ params:
   math: true
   socialIcons:
     - name: Email
-      url: mailto:mdemon7475@gmail.com
+      url: mailto:emon.hossain@bracu.ac.bd
     - name: CV
       url: cv.pdf
     - name: Google Scholar
@@ -72,7 +72,7 @@ params:
       url: https://medium.com/@emonhossainraihan
 
   assets:
-    theme_color: "#fbfaf7"
+    theme_color: "#f8f9fb"
     disableHLJS: true
     disableScrollBarStyle: true
   cover:

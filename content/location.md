@@ -16,4 +16,4 @@ Bangladesh
 
 Desk T264, 4th floor, MNS department, BRAC University.
 
-Please [email me](mailto:mdemon7475@gmail.com) before visiting to confirm my availability. See [office hours](/officehours/) for meeting information.
+Please [email me](mailto:emon.hossain@bracu.ac.bd) before visiting to confirm my availability. See [office hours](/officehours/) for meeting information.

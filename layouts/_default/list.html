@@ -1,30 +1,39 @@
 {{ define "main" }}
 <header class="page-header">
-  <p class="eyebrow">{{ if eq .Kind "term" }}Explore a topic{{ else }}{{ site.Title }} / {{ .Title }}{{ end }}</p>
   <h1>{{ .Title }}</h1>
-  {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
+  {{ if not .Content }}
+    {{ with .Description }}<p class="post-description">{{ . }}</p>{{ end }}
+  {{ end }}
 </header>
 {{ with .Content }}<div class="post-content section-content">{{ . }}</div>{{ end }}
+
 {{ $pages := union .RegularPages .Sections }}
-{{ $paginator := .Paginate $pages.ByDate.Reverse }}
-<div class="academic-list">
+{{ $pages = $pages.ByDate.Reverse }}
+{{ if eq .Section "teaching" }}
+  {{ $pages = $pages.ByTitle }}
+{{ end }}
+{{ $paginator := .Paginate $pages }}
+{{ if $paginator.Pages }}
+<ul class="section-directory">
   {{ range $paginator.Pages }}
-  <article class="list-item">
-    <div class="list-item-meta">{{ if eq .Section "teaching" }}Course materials{{ else }}{{ .Date.Format "2006" }}{{ end }}</div>
-    <div class="list-item-body">
-      <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-      {{ with .Params.summary | default .Description }}<p>{{ . | plainify }}</p>{{ end }}
-      {{ if eq .Section "papers" }}<p class="item-authors">{{ partial "author.html" . }}</p>{{ end }}
-      <a class="text-link" href="{{ .RelPermalink }}">{{ if eq .Section "teaching" }}View course{{ else if eq .Section "papers" }}View research{{ else }}Read note{{ end }} <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
+  <li class="directory-entry">
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    {{ if eq .Section "papers" }}
+    <p class="directory-meta">{{ partial "author.html" . }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006" }}</time></p>
+    {{ else if eq .Section "blog" }}
+    <p class="directory-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2006" }}</time></p>
+    {{ end }}
+    {{ with .Params.summary | default .Description }}<p>{{ . | plainify }}</p>{{ end }}
+  </li>
   {{ end }}
-</div>
+</ul>
+{{ end }}
+
 {{ if gt $paginator.TotalPages 1 }}
 <nav class="pagination" aria-label="Pagination">
-  {{ if $paginator.HasPrev }}<a class="prev" href="{{ $paginator.Prev.URL }}">← Previous</a>{{ end }}
+  {{ if $paginator.HasPrev }}<a class="prev" href="{{ $paginator.Prev.URL }}">Previous</a>{{ end }}
   <span>{{ $paginator.PageNumber }} / {{ $paginator.TotalPages }}</span>
-  {{ if $paginator.HasNext }}<a class="next" href="{{ $paginator.Next.URL }}">Next →</a>{{ end }}
+  {{ if $paginator.HasNext }}<a class="next" href="{{ $paginator.Next.URL }}">Next</a>{{ end }}
 </nav>
 {{ end }}
 {{ end }}

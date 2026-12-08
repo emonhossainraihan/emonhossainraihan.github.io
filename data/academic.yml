@@ -1,14 +1,14 @@
 role: Lecturer in Mathematics
+department: Department of Mathematics and Natural Sciences
 institution: BRAC University
 location: Dhaka, Bangladesh
-intro: "My interests lie in geometry, algebra, and the connections between mathematics and computation."
-welcome: "Here you’ll find my teaching materials, research, and notes on the mathematics I’m exploring."
+intro: "My master’s thesis focused on Calabi–Yau manifolds. I teach calculus, complex variables, linear algebra, and Fourier analysis."
 portrait: picture.jpeg
-email: mdemon7475@gmail.com
+email: emon.hossain@bracu.ac.bd
 scholar: https://scholar.google.com/citations?user=H81ncQcAAAAJ
 github: https://github.com/emonhossainraihan
 interests:
-  - Differential geometry
-  - Algebraic geometry
-  - Mathematical physics
-  - Computational mathematics
+  - differential geometry
+  - algebraic geometry
+  - mathematical physics
+  - computational mathematics
