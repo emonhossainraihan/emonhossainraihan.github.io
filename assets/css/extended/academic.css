@@ -450,6 +450,10 @@ mjx-container[display="true"] {
     align-items: flex-start;
   }
 
+  .nav-links {
+    column-gap: .75rem;
+  }
+
   .faculty-profile {
     grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 18vw, 7rem);
     grid-template-areas:
