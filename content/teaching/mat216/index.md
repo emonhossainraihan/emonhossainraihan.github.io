@@ -65,7 +65,7 @@ The formula trees used in class are in chapters 11 and 12 of the lecture notes.
 [Lecture 15](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-15.pdf) ·
 [Lecture 16](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-16.pdf)
 
-[Browse the Summer 2025 slide folder on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT216/pdfs/slides).
+[Slide folder on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT216/pdfs/slides).
 
 ## Further explorations
 
