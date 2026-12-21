@@ -36,10 +36,14 @@ An introduction to linear algebra and Fourier analysis, emphasizing geometric in
 
 ## Lecture notes
 
-- [Download lecture notes](MAT216_Lecture_Notes.pdf)
+- [Latest lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216_Lecture_Notes/main.pdf)
 - [Read the live version on Overleaf](https://www.overleaf.com/read/rxjqsvjzwspr#80b08c)
 
 The formula trees used in class are in chapters 11 and 12 of the lecture notes.
+
+## Lecture slides
+
+[Browse the Summer 2025 lecture slides on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT216_Summer_25_Slides/template). The folder contains the PDFs for lectures 1–16.
 
 ## Further explorations
 

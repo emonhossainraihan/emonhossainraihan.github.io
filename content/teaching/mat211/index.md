@@ -1,7 +1,7 @@
 ---
 title: "MAT211: Calculus II"
 description: "Multivariable calculus, from limits and differentiation to Taylor expansions, extrema, and double integrals."
-summary: "Multivariable calculus with 16 lectures on limits, derivatives, Taylor expansions, extrema, and integration."
+summary: "Multivariable calculus with lectures on limits, derivatives, Taylor expansions, extrema, integration, and vector calculus."
 author: Emon Hossain
 tags: ["Calculus", "Multivariable Calculus", "Teaching"]
 hideMeta: true
@@ -13,7 +13,7 @@ MAT211 covers the foundations of multivariable calculus, from the derivative as 
 
 ## Lecture notes
 
-- [Download the complete lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lecture-MAT211/main/main.pdf)
+- [Latest complete lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lecture-MAT211/main/main.pdf)
 - [Browse the LaTeX source on GitHub](https://github.com/emonhossainraihan/Lecture-MAT211)
 
 ## Lecture outline
@@ -51,8 +51,9 @@ MAT211 covers the foundations of multivariable calculus, from the derivative as 
 
 15. Double and iterated integrals
 16. Change of variables in multiple integrals
+17. Vector calculus
 
-[LaTeX sources for lectures 15–16](https://github.com/emonhossainraihan/Lecture-MAT211/tree/main/Lectures/Integration)
+[LaTeX sources for the integration and vector calculus lectures](https://github.com/emonhossainraihan/Lecture-MAT211/tree/main/Lectures/Integration)
 
 ## References
 

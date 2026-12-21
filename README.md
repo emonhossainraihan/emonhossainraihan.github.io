@@ -31,6 +31,17 @@ Hugo writes the generated site into `public/`. Edit the source files, not the ge
 
 Existing course URLs and downloads are retained.
 
+## Update lecture PDFs
+
+The course pages use links to PDFs on the lecture repositories’ `main` branches. To revise a lecture, compile the PDF and commit it to the same path in its lecture repository. GitHub serves the updated PDF through the existing link, so the website does not need to be rebuilt. If you add, rename, or move a PDF, update its link in the course page.
+
+| Course | Repository | Published PDFs |
+| --- | --- | --- |
+| MAT110 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT110/pdfs/notes/` |
+| MAT211 | [Lecture-MAT211](https://github.com/emonhossainraihan/Lecture-MAT211) | `main.pdf` |
+| MAT215 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT215__Lecture_Notes/main.pdf` and `MAT215_Slides/template/` |
+| MAT216 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT216_Lecture_Notes/main.pdf` and `MAT216_Summer_25_Slides/template/` |
+
 ## Write LaTeX in Markdown
 
 Mathematics is enabled sitewide. Goldmark's passthrough extension preserves LaTeX before **MathJax 4.1.3** renders it in the browser.
