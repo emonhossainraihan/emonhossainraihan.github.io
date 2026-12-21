@@ -7,13 +7,13 @@ description: "Mailing address and office information for Emon Hossain at BRAC Un
 ## Mailing address
 
 Emon Hossain<br>
-Mathematics and Natural Sciences<br>
+Department of Mathematics and Physical Sciences<br>
 BRAC University<br>
 Merul Badda, Dhaka 1212<br>
 Bangladesh
 
 ## Office
 
-Desk T264, 4th floor, MNS department, BRAC University.
+Desk T264 on the fourth floor at BRAC University.
 
 Please [email me](mailto:emon.hossain@bracu.ac.bd) before visiting to confirm my availability. See [office hours](/officehours/) for meeting information.

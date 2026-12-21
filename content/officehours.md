@@ -4,9 +4,9 @@ hidemeta: true
 description: "Arrange a meeting to discuss coursework or research."
 ---
 
-Please [email me](mailto:emon.hossain@bracu.ac.bd) to arrange a meeting and confirm the current schedule. Meetings usually take place in my [office](/location/); a virtual meeting on Zoom is also possible on request.
+Please [email me](mailto:emon.hossain@bracu.ac.bd) to arrange a meeting and confirm my availability. We can meet in my [office](/location/) or on Zoom.
 
-The previously listed schedule was Saturday and Thursday, 9:30 AM–7:30 PM, on the 4th floor of the MNS department. Please confirm by email before visiting, as teaching schedules change between semesters.
+My previous office hours were on Saturdays and Thursdays from 9:30 a.m. to 7:30 p.m. Teaching schedules change between semesters, so please confirm a time before visiting.
 
 ## Before a research meeting
 

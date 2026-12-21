@@ -7,7 +7,7 @@ showToc: true
 hideMeta: true
 ---
 
-These examples show the LaTeX syntax supported in these notes. Write the source directly in a Markdown file; the site typesets it with MathJax.
+These examples show the LaTeX syntax supported in these notes. Write the source directly in a Markdown file, and the site will typeset it with MathJax.
 
 ## Inline mathematics
 
@@ -97,4 +97,4 @@ Create a new file with `hugo new content blog/my-note.md`, replace the title and
 
 Keep source examples in fenced code blocks, as above, to display the LaTeX itself. For an ordinary dollar sign outside mathematics, write `\\$`.
 
-MathJax loads from a public CDN, so an internet connection is needed to typeset equations. The Markdown and course downloads remain ordinary static files on GitHub Pages.
+MathJax loads from a public CDN, so rendering equations requires an internet connection.

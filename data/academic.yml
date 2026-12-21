@@ -1,12 +1,13 @@
 role: Lecturer in Mathematics
-department: Department of Mathematics and Natural Sciences
+department: Department of Mathematics and Physical Sciences
 institution: BRAC University
 location: Dhaka, Bangladesh
-intro: "My master’s thesis focused on Calabi–Yau manifolds. I teach calculus, complex variables, linear algebra, and Fourier analysis."
+intro: "I earned my B.S. and M.S. in mathematics from the University of Dhaka. My master’s thesis focused on Calabi–Yau manifolds. At BRAC University, I teach calculus, complex variables, linear algebra, and Fourier analysis."
 portrait: picture.jpeg
 email: emon.hossain@bracu.ac.bd
 scholar: https://scholar.google.com/citations?user=H81ncQcAAAAJ
 github: https://github.com/emonhossainraihan
+facultyProfile: https://www.bracu.ac.bd/about/people/emon-hossain
 interests:
   - differential geometry
   - algebraic geometry

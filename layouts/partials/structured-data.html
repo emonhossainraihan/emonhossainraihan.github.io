@@ -1,0 +1,54 @@
+{{- $academic := site.Data.academic -}}
+{{- $homeURL := site.Home.Permalink -}}
+{{- $personID := printf "%s#person" $homeURL -}}
+{{- $websiteID := printf "%s#website" $homeURL -}}
+{{- if or .IsHome (eq .Path "/about") -}}
+  {{- $person := dict
+    "@type" "Person"
+    "@id" $personID
+    "name" site.Title
+    "url" $homeURL
+    "image" (absURL $academic.portrait)
+    "jobTitle" $academic.role
+    "worksFor" (dict "@type" "CollegeOrUniversity" "name" $academic.institution "url" "https://www.bracu.ac.bd/")
+    "sameAs" (slice $academic.facultyProfile $academic.scholar $academic.github)
+  -}}
+  {{- $profile := dict
+    "@type" "ProfilePage"
+    "@id" (printf "%s#profile" .Permalink)
+    "url" .Permalink
+    "name" (cond .IsHome (site.Params.homeTitle | default site.Title) (printf "About %s" site.Title))
+    "description" (.Description | default site.Params.description)
+    "mainEntity" $person
+    "isPartOf" (dict "@id" $websiteID)
+  -}}
+  {{- $graph := slice $profile -}}
+  {{- if .IsHome -}}
+    {{- $website := dict "@type" "WebSite" "@id" $websiteID "name" site.Title "url" $homeURL "publisher" (dict "@id" $personID) -}}
+    {{- $graph = $graph | append $website -}}
+  {{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
+{{- else if and .IsPage .CurrentSection (not .CurrentSection.IsHome) -}}
+  {{- $section := dict "@type" "ListItem" "position" 1 "name" .CurrentSection.Title "item" .CurrentSection.Permalink -}}
+  {{- $page := dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink -}}
+  {{- $breadcrumbs := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice $section $page) }}
+<script type="application/ld+json">{{ $breadcrumbs | jsonify | safeJS }}</script>
+{{- end -}}
+
+{{- if and .IsPage (eq .Section "blog") -}}
+  {{- $author := dict "@type" "Person" "@id" $personID "name" site.Title "url" $homeURL -}}
+  {{- $article := dict
+    "@context" "https://schema.org"
+    "@type" "BlogPosting"
+    "headline" .Title
+    "mainEntityOfPage" .Permalink
+    "description" (.Description | default (.Summary | plainify))
+    "author" $author
+    "datePublished" (.PublishDate.Format "2006-01-02T15:04:05Z07:00")
+    "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+  -}}
+  {{- with .Params.cover.image -}}
+    {{- $article = merge $article (dict "image" (absURL .)) -}}
+  {{- end }}
+<script type="application/ld+json">{{ $article | jsonify | safeJS }}</script>
+{{- end }}

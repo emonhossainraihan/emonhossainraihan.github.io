@@ -79,4 +79,4 @@ A geometric introduction to complex variables, complex integration, and Laplace 
 
 [Fall 2024 Discord](https://discord.gg/H6WtFSHksV) · [Spring 2026 Discord](https://discord.gg/75Qr8veW56)
 
-For access to other course communities, please [email me](mailto:mdemon7475@gmail.com).
+For access to other course communities, please [email me](mailto:emon.hossain@bracu.ac.bd).

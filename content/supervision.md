@@ -6,7 +6,7 @@ showToc: true
 math: false
 ---
 
-If you’d like me to supervise your thesis or project, [email me at emon.hossain@bracu.ac.bd](mailto:emon.hossain@bracu.ac.bd?subject=Thesis%20or%20project%20supervision). Tell me which topic interests you, a little about your mathematical background, and any question you’d like to explore. You can start with the first reading in the area that interests you.
+If you’d like me to supervise your thesis or project, tell me about your mathematical background, which topic interests you, and what questions you’d like to explore. You can start with the first reading in the area that interests you. [Email me at emon.hossain@bracu.ac.bd](mailto:emon.hossain@bracu.ac.bd?subject=Thesis%20or%20project%20supervision).
 
 ## Infinite-dimensional Lie algebras and mathematical physics
 

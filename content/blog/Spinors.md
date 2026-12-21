@@ -4,19 +4,19 @@ date: 2024-09-15
 lastmod: 2024-09-15
 tags: ["Spinor", "Mathematical-Physics"]
 author: ["Emon Hossain"]
-description: "An informal introduction to spinors, Pauli matrices, and rotations."
+description: "An introduction to spin geometry through spinors, Pauli matrices, and rotations in three dimensions."
 summary: "Explore how Pauli matrices and two-sided transformations connect vectors, rotations, and spinors."
 cover:
   image: "/blog/spinor.png"
-  alt: "What is Spinor"
+  alt: "Illustration for What is a spinor?"
   relative: false
 showToc: true
 disableAnchoredHeadings: false
 ---
 
-In this blog, we'll provide a brief introduction to spinors. Don't worry, all you need is a basic understanding of linear algebra—that's it! I may be a bit informal at times, but you know how to Google, right? I'll do my best to keep things simple and clear. To be honest, I only know a little about spinors myself. :3 Let's start!
+This note introduces spinors through a basic question in spin geometry. How do Pauli matrices describe rotations in three dimensions? A basic understanding of linear algebra is enough to get started.
 
-We can convert a $3D$-vector into $2\times 2$ Pauli vector using Pauli matrices as a basis. That means for traditional basis $\vec e_1, \vec e_2$ and $\vec e_3$ we choose $\sigma_x, \sigma_y$ and $\sigma_z$. Hence, $V=V^ie_i$ become $V=V^i\sigma_i$ where,
+We can represent a three-dimensional vector as a $2\times 2$ matrix using the Pauli matrices as a basis. The standard basis vectors $\vec e_1$, $\vec e_2$, and $\vec e_3$ correspond to $\sigma_x$, $\sigma_y$, and $\sigma_z$, respectively. The components stay the same when we write $V^ie_i$ as $V^i\sigma_i$.
 
 $$
 \begin{aligned}
@@ -34,16 +34,16 @@ i&0
 \end{aligned}
 $$
 
-Each of these Pauli matrices is trace-less with determinant of $-1$. Some properties of these Pauli matrices are:
+Each Pauli matrix is traceless and has determinant $-1$.
 
-- Traceless $\operatorname{tr}(\sigma_i)=0$
-- Hermitian $(\sigma_i)^\dagger=\sigma_i$
-- Square to identity $(\sigma_i)^2=I_2$
-- Anti-commute $\sigma_i\sigma_j=-\sigma_j\sigma_i,\quad i\neq j$
+- The trace vanishes, $\operatorname{tr}(\sigma_i)=0$.
+- Each matrix is Hermitian, $(\sigma_i)^\dagger=\sigma_i$.
+- Each matrix squares to the identity, $(\sigma_i)^2=I_2$.
+- Distinct Pauli matrices anticommute, $\sigma_i\sigma_j=-\sigma_j\sigma_i$ for $i\neq j$.
 
-Third and fourth can be summarized by anti-commutation: $\sigma_i\sigma_j+\sigma_j\sigma_i=\{\sigma_i,\sigma_j\}=2\delta_{ij}$.
+The last two properties combine into the anticommutation relation $\sigma_i\sigma_j+\sigma_j\sigma_i=\{\sigma_i,\sigma_j\}=2\delta_{ij}I_2$.
 
-Considering them as a basis can make life easier because then we can write:
+Using this basis, we can write the vector as a matrix.
 
 $$
 \begin{bmatrix}
@@ -69,11 +69,11 @@ $$
 \end{bmatrix}}_{\text{Weyl Spinors}}
 $$
 
-Don't worry, I will explain how we can factor them in terms of Spinors.
+We’ll look at when such a factorization is possible after studying reflections and rotations.
 
-Let define the Pauli vector as: $V=x\sigma_x+y\sigma_y+z\sigma_z$. Because we can represent reflection and rotation easily on this basis.
+Let $V=x\sigma_x+y\sigma_y+z\sigma_z$ be the Pauli matrix representation of the vector. This basis makes it easier to describe reflections and rotations.
 
-Let's give a try for conjugating the Pauli vector by $\sigma_z$,
+Let’s conjugate $V$ by $\sigma_z$.
 
 $$
 \begin{aligned}
@@ -92,11 +92,11 @@ V&\rightarrow -\sigma_z^{-1} V\sigma_z\\
 &=-\sigma_z (x\sigma_x+y\sigma_y+z\sigma_z)\sigma_z\\
 &= -(x\sigma_z\sigma_x\sigma_z+y\sigma_z\sigma_y\sigma_z+z\sigma_z\sigma_z\sigma_z)\\
 &=x\sigma_x+y\sigma_y-z\sigma_z\\
-&=\text{Reflection along z-axis}
+&=\text{reflection across the }xy\text{-plane}
 \end{aligned}
 $$
 
-Let's further generalize it to make reflection along unit vector $U$:
+More generally, let $U$ represent the unit normal to the plane of reflection. The map $V\mapsto-UVU$ reverses the component parallel to the normal and preserves the perpendicular component.
 
 $$
 \begin{aligned}
@@ -108,7 +108,7 @@ V&\rightarrow -UVU\\
 \end{aligned}
 $$
 
-Great! So far so good. But now instead of reflection, we want to represent rotation. And we already knew that, "A rotation is nothing but two reflections". For that, we need two mirrors which will be used in reflections. The angle between them is the half of the rotation. Again, start with some trial. Let's try to rotate the Pauli vector by angle $\theta$ in $xy$-plane. For this, we first reflect along the $x$-axis. And rotate further by another mirror which creates $\theta/2$ angle from the $x$-axis which we denoted by $\tau=\cos\frac{\theta}{2}\sigma_x+\sin\frac{\theta}{2}\sigma_y$.
+A rotation is the composition of two reflections in planes that meet at half the rotation angle. To rotate by $\theta$ in the $xy$-plane, first reflect across the plane with normal $\sigma_x$. Then reflect across the plane with normal $\tau=\cos\frac{\theta}{2}\sigma_x+\sin\frac{\theta}{2}\sigma_y$.
 
 $$
 \begin{aligned}
@@ -120,7 +120,7 @@ $$
 \end{aligned}
 $$
 
-Writing the first term in matrix notation we get,
+Writing the first factor in matrix form gives
 
 $$
 \begin{aligned}
@@ -142,7 +142,7 @@ e^{-i\frac{\theta}{2}}&0\\0&e^{i\frac{\theta}{2}}
 \end{aligned}
 $$
 
-Do the same thing for the right term and by combining all expression $(1)$ become:
+Writing the right factor in matrix form and combining the factors gives
 
 $$
 \begin{aligned}
@@ -168,7 +168,7 @@ e^{i\theta}(x+iy)&=(\cos\theta+i\sin\theta)(x+iy)\\
  &= (x\cos\theta-y\sin\theta)+i(x\sin\theta+y\cos\theta)
 \end{aligned}
 $$
-Which exactly matches our rotation transformation in $3$-dimension by angle $\theta$:
+These components match the usual three-dimensional rotation through an angle $\theta$ in the $xy$-plane.
 $$
 \begin{aligned}
 \begin{bmatrix}
@@ -183,7 +183,7 @@ x\\y\\z
 \end{aligned}
 $$
 
-Similiarly, Rotate the Pauli vector by angle $\theta$ in $yz$-plane and $zx$-plane we get:
+The same construction gives rotations through $\theta$ in the $yz$- and $zx$-planes.
 
 $$
 \begin{aligned}
@@ -192,7 +192,7 @@ V&\rightarrow\left(\cos\frac{\theta}{2}I-\sin\frac{\theta}{2}\sigma_y\sigma_z\ri
 \end{aligned}
 $$
 
-And their corresponding matrix expression becomes,
+The corresponding matrices are
 
 $$
 \begin{aligned}
@@ -209,7 +209,7 @@ e^{-i\frac{\theta}{2}}&0\\0&e^{i\frac{\theta}{2}}
 \end{aligned}
 $$
 
-Hence, the two-sided rotation of our Pauli vector worked. It turns out that this two-sided rotation matrices are special unitary $2\times2$ matrices. For example,
+The matrices that act on either side of $V$ are special unitary $2\times2$ matrices. Here is the unitarity check for one of them.
 
 $$
 \begin{aligned}
@@ -240,7 +240,7 @@ And $\det \begin{pmatrix}
 
 > **Spoiler:** they are $SU(2)$ matrices. Let's try to justify it.
 
-We start assuming that rotating a Pauli-vector can be done with a double-sided transformation with matrices $A, B$: $V\rightarrow AVB$. Then we can figure out what $A, B$ look like from the properties of the Pauli vector. Since the Pauli vector is hermitian, the resulting Pauli vector after the transformation should also be hermitian $AVB=(AVB)^\dagger$. This gives us:
+Suppose a rotation acts on the Pauli vector by $V\rightarrow AVB$. We can use the properties of $V$ to find conditions on $A$ and $B$. In particular, the transformed matrix must still be Hermitian, so $AVB=(AVB)^\dagger$.
 
 $$
 \begin{aligned}
@@ -250,7 +250,7 @@ AVB&=(AVB)^\dagger\\
 \end{aligned}
 $$
 
-This hints to us, $A=B^\dagger$ and $B=A^\dagger$. This implies, $B=A^\dagger$. Hence, $V\rightarrow AVA^\dagger$. Again, determinant or squared length $\det V=-\|\vec v\|^2$ unchanged after rotation.
+This suggests choosing $B=A^\dagger$, which gives $V\rightarrow AVA^\dagger$. The determinant $\det V=-\|\vec v\|^2$ should stay the same under a rotation.
 
 $$
 \begin{aligned}
@@ -271,7 +271,7 @@ V&\rightarrow AVA^\dagger\\
 \end{aligned}
 $$
 
-So, there is a redundancy in the $A$ matrices for doing rotations. But we can always force a matrix to have a determinant $1$ without changing the phase because of the double-sided transformation.
+Multiplying $A$ by a scalar phase leaves the two-sided transformation unchanged. We can use that freedom to make its determinant equal to $1$.
 
 $$
 \text{If }\det \begin{bmatrix}
@@ -281,8 +281,9 @@ $$
 \end{bmatrix}\right)=+1
 $$
 
-With, $$(Ae^{-i\frac{\theta}{2}})V(Ae^{-i\frac{\theta}{2}})^\dagger=AVA^\dagger$$
-Finally, the Pauli vector has no trace.
+The phase cancels in the product.
+$$(Ae^{-i\frac{\theta}{2}})V(Ae^{-i\frac{\theta}{2}})^\dagger=AVA^\dagger$$
+The transformed Pauli vector must also remain traceless.
 
 $$
 \begin{aligned}
@@ -315,7 +316,7 @@ But, $$A^\dagger A=\begin{bmatrix}
     \underbrace{\alpha^*\alpha+\beta^*\beta}_{\geq 0}&-\-&-
     \end{bmatrix}\implies A^\dagger A=I$$
 
-This implies $A^\dagger=A^{-1}$. Altogether we can say, $A\in SU(2)$, that means rotating a Pauli vector we need:
+This gives $A^\dagger=A^{-1}$. Together with $\det A=1$, it means $A\in SU(2)$. The rotation acts on the Pauli vector by conjugation.
 
 $$
 [SU(2)]\begin{bmatrix}
@@ -324,13 +325,13 @@ $$
 \end{bmatrix}[SU(2)]^\dagger
 $$
 
-Ugh! Too many computation!
+That was a lot of computation!
 
-And we know that all $SU(2)$ matrices look like, $$A=\begin{bmatrix}
+Every $SU(2)$ matrix has the form $$A=\begin{bmatrix}
     \alpha&-\beta^*\\ \beta&\alpha^*
-\end{bmatrix},\quad \det(A)=+1\implies |\alpha^2|+|\beta|^2=1$$
+\end{bmatrix},\quad \det(A)=+1\implies |\alpha|^2+|\beta|^2=1.$$
 
-That means we have $4$-real constraints. But we can deduce one more from the determinant condition of $U(2)$ matrix: $e^{i\theta}=1\implies \theta=0$. This reflects there are $3$ independent planes of rotation, $xy,yz$ and $zx$-plane. Now, again replace $A\rightarrow-A$ we get,
+The two complex numbers $\alpha$ and $\beta$ give four real parameters. The normalization imposes one real constraint, leaving three degrees of freedom. Replacing $A$ by $-A$ gives the same rotation.
 
 $$
 \begin{aligned}
@@ -364,7 +365,7 @@ e^{-i\frac{\theta}{2}}&0\\
 \end{aligned}
 $$
 
-Wait a minute, doesn't it look like a quaternion transformation? We can find the equivalence by considering the unit quaternions to $SU(2)$ matrices. In fact, our Pauli matrices look like the quaternion imaginary units.
+This resembles a quaternion rotation. Unit quaternions correspond to matrices in $SU(2)$. The products of Pauli matrices below correspond to the imaginary quaternion units.
 
 $$
 i\leftrightarrow-\sigma_y\sigma_z,\quad j\leftrightarrow-\sigma_z\sigma_x,\quad k\leftrightarrow-\sigma_x\sigma_y
@@ -376,14 +377,14 @@ $$
 \left(\cos\frac{\theta}{2}+\sin\frac{\theta}{2}[a^xi+a^yj+a^zk]\right) v\left(\cos\frac{\theta}{2}+\sin\frac{\theta}{2}[a^xi+a^yj+a^zk]\right)^*
 $$
 
-where $a^xi+a^yj+a^zk$ represent the axis of rotation.
+where $a^xi+a^yj+a^zk$ represents the axis of rotation.
 
 **Definition**: A spin group $\operatorname{Spin}(n)$ is defined as a double cover of the special orthogonal group $SO(n)$ satisfying some more condition.
 $$1\rightarrow\mathbb Z_2\rightarrow\operatorname{Spin}(n)\rightarrow SO(n)\rightarrow 1$$
 
-Okay, Let's justify the following statement, "A 3D vector can be factored into column and row spinors".
+When can a matrix representing a three-dimensional vector be factored into a column spinor and a row spinor?
 
-We know that most of the time we can factor our matrix into two small matrices. If we factor our Pauli vector into a pair of Pauli Spinors then each Spinor only transforms with a single $SU(2)$ matrix.
+When a Pauli matrix representation admits this factorization, each spinor factor transforms with a single $SU(2)$ matrix.
 
 $$
 \begin{aligned}
@@ -411,7 +412,7 @@ z&x-iy\\x+iy&-z
 \end{aligned}
 $$
 
-This explains why Spinor rotates half as much as vectors do. So, we want,
+The half-angle appears in each spinor’s transformation matrix. To find the two factors, match their product to the entries of $V$.
 
 $$
 \begin{bmatrix}
@@ -428,7 +429,7 @@ $$
 \end{cases}
 $$
 
-Which have a solution only when $\det M=0\implies -(x^2+y^2+z^2)=0$. So, we have:
+These equations require $\det V=-(x^2+y^2+z^2)=0$. For real coordinates, this forces the zero vector. The following nonzero example uses complex coordinates.
 
 $$
 \begin{aligned}
@@ -444,7 +445,7 @@ z&=i\sqrt{x^2+y^2}\\
 \end{aligned}
 $$
 
-Relabelling $a,b$ into $\epsilon^1,\epsilon^2$ we get,
+Relabeling $a$ and $b$ as $\epsilon^1$ and $\epsilon^2$ gives
 
 $$
 \begin{bmatrix}
@@ -467,7 +468,7 @@ $$
 \end{bmatrix}
 $$
 
-We can always multiply our Spinors by a complex number with magnitude $A$ and phase $\theta$,
+Multiplying the column by a nonzero complex scalar $Ae^{i\theta}$ and the row by its reciprocal leaves the product unchanged.
 
 $$
 \begin{bmatrix}
@@ -477,7 +478,7 @@ $$
 \end{bmatrix}
 $$
 
-When we choose $Ae^{i\theta}=\epsilon^1$ then we get,
+If $\epsilon^1\ne0$, we can normalize the first component of the column to $1$.
 
 $$
 \begin{bmatrix}
@@ -491,9 +492,9 @@ $$
 \end{bmatrix}
 $$
 
-Then we can relate our ratio $\frac{\epsilon^2}{\epsilon^1}$ with the concept of Projective geometry. When several Spinors have the same component ratio, we do consider them to be different Spinors but they are all associated with the same Pauli vector. So, they can be grouped together in a kind of family. Now, back to our half-rotation equation. For $\epsilon=\begin{bmatrix}
+The ratio $\frac{\epsilon^2}{\epsilon^1}$ describes a point in projective space. Spinors with the same component ratio differ by a scalar. The factorization of $V$ stays the same if we scale the row by the reciprocal. Now consider the norm of $\epsilon=\begin{bmatrix}
     \epsilon^1\\ \epsilon^2
-\end{bmatrix}$ we know that $\|\epsilon\|^2=\epsilon^\dagger\epsilon$. When we apply $SU(2)$ multiplication,
+\end{bmatrix}$. Its squared norm is $\|\epsilon\|^2=\epsilon^\dagger\epsilon$, which is preserved under multiplication by a matrix in $SU(2)$.
 
 $$
 \begin{aligned}
@@ -503,7 +504,7 @@ $$
 \end{aligned}
 $$
 
-But what if our Pauli vector has $\det V\neq 0$. Then we can't factor it like $(3)$.
+If $\det V\neq 0$, a single column–row product cannot represent $V$. We can instead write it as a sum of such products.
 
 $$
 \begin{aligned}
@@ -538,9 +539,9 @@ $$
 \end{aligned}
 $$
 
-That's it for today. I will write another blog where we can see how Clifford algebra help us to understand Spinor.
+That’s it for today. In a future note, I’ll explore how Clifford algebras help us understand spinors.
 
-Please let me know if you find any errors at `mdemon7475@gmail.com`.
+Please [email me](mailto:emon.hossain@bracu.ac.bd) if you spot an error.
 
 Some useful links:
 

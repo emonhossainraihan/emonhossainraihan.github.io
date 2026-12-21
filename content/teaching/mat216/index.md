@@ -70,7 +70,7 @@ The formula trees used in class are in chapters 11 and 12 of the lecture notes.
 ## Further explorations
 
 - [Denoising sound with Fourier transforms — notebook](https://github.com/emonhossainraihan/MAT216_BracU/blob/main/demo.ipynb)
-- Why matrix exponentials solve systems of ordinary differential equations:
+- Why matrix exponentials solve systems of ordinary differential equations.
 
 $$
 \begin{aligned}
