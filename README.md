@@ -33,14 +33,14 @@ Existing course URLs and downloads are retained.
 
 ## Update lecture PDFs
 
-The course pages use links to PDFs on the lecture repositories’ `main` branches. To revise a lecture, compile the PDF and commit it to the same path in its lecture repository. GitHub serves the updated PDF through the existing link, so the website does not need to be rebuilt. If you add, rename, or move a PDF, update its link in the course page.
+The course pages link to PDFs on the lecture repositories’ `main` branches. To revise a lecture, compile the PDF and push it to the same path in its lecture repository. The existing link will serve the updated PDF without a website rebuild. The slide folder links also show newly added files. Update the course page if you want a new direct link or if a linked PDF moves.
 
 | Course | Repository | Published PDFs |
 | --- | --- | --- |
-| MAT110 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT110/pdfs/notes/` |
+| MAT110 | [Lectures](https://github.com/emonhossainraihan/Lectures) | Individual lecture PDFs in `MAT110/pdfs/notes/`, supplements in `MAT110/pdfs/notes/` and `MAT110/pdfs/examples/` |
 | MAT211 | [Lecture-MAT211](https://github.com/emonhossainraihan/Lecture-MAT211) | `main.pdf` |
-| MAT215 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT215__Lecture_Notes/main.pdf` and `MAT215_Slides/template/` |
-| MAT216 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT216_Lecture_Notes/main.pdf` and `MAT216_Summer_25_Slides/template/` |
+| MAT215 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT215/pdfs/notes/main.pdf`, `MAT215/pdfs/slides/`, and the Lecture 7A handout in `MAT215/pdfs/handouts/` |
+| MAT216 | [Lectures](https://github.com/emonhossainraihan/Lectures) | `MAT216/pdfs/notes/main.pdf` and `MAT216/pdfs/slides/` |
 
 ## Write LaTeX in Markdown
 

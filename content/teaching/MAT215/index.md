@@ -31,22 +31,41 @@ A geometric introduction to complex variables, complex integration, and Laplace 
 
 ## Lecture notes
 
-- [Latest lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215__Lecture_Notes/main.pdf)
+- [Latest compiled lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/notes/main.pdf)
 - [Differentiability in higher dimensions and in the complex plane — video](https://www.youtube.com/watch?v=e9X3zvyuvhk)
 
 ## Lecture slides
 
 ### Complex variables
 
-[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-01.pdf) · [Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-02.pdf) · [Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-03.pdf) · [Lecture 4](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-04.pdf) · [Lecture 5](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/lecture-05.pdf) · [Lecture 6](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-06.pdf) · [Lecture 7A](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-07%20A.pdf) · [Lecture 7B](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-07%20B.pdf) · [Lecture 8](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-08.pdf) · [Lecture 9](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Lecture-09.pdf)
+[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-01.pdf) ·
+[Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-02.pdf) ·
+[Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-03.pdf) ·
+[Lecture 4](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-04.pdf) ·
+[Lecture 5](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/lecture-05.pdf) ·
+[Lecture 6](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-06.pdf) ·
+[Lecture 7A handout](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/handouts/Lecture-07%20A.pdf) ·
+[Lecture 7B](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-07%20B.pdf) ·
+[Lecture 8](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-08.pdf) ·
+[Lecture 9](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Lecture-09.pdf)
+
+[Supplementary slides on limits in higher dimensions](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/dump_1.pdf)
 
 ### Integration
 
-[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Integration_Lecture-01.pdf) · [Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Integration%20Lecture-02.pdf) · [Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Integration%20Lecture-03.pdf)
+[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Integration_Lecture-01.pdf) ·
+[Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Integration%20Lecture-02.pdf) ·
+[Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Integration%20Lecture-03.pdf)
 
 ### Laplace transforms
 
-[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Laplace_Lecture-01.pdf) · [Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Laplace_L-02.pdf) · [Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Laplace_L-03.pdf) · [Lecture 4](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Laplace_L-04.pdf) · [Lecture 5](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215_Slides/template/Laplace_L-05.pdf)
+[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Laplace_Lecture-01.pdf) ·
+[Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Laplace%20Lecture-02.pdf) ·
+[Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Laplace%20Lecture-03.pdf) ·
+[Lecture 4](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Laplace_L-04.pdf) ·
+[Lecture 5](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT215/pdfs/slides/Laplace_L-05.pdf)
+
+[Browse the slide folder on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT215/pdfs/slides).
 
 ## Fall 2025 materials
 

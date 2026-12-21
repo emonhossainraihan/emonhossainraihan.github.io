@@ -36,14 +36,36 @@ An introduction to linear algebra and Fourier analysis, emphasizing geometric in
 
 ## Lecture notes
 
-- [Latest lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216_Lecture_Notes/main.pdf)
+- [Latest compiled lecture notes (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/notes/main.pdf)
 - [Read the live version on Overleaf](https://www.overleaf.com/read/rxjqsvjzwspr#80b08c)
 
 The formula trees used in class are in chapters 11 and 12 of the lecture notes.
 
 ## Lecture slides
 
-[Browse the Summer 2025 lecture slides on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT216_Summer_25_Slides/template). The folder contains the PDFs for lectures 1–16.
+### Linear algebra
+
+[Lecture 1](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-01.pdf) ·
+[Lecture 2](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-02.pdf) ·
+[Lecture 3](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-03.pdf) ·
+[Lecture 4](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-04.pdf) ·
+[Lecture 5](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-05.pdf) ·
+[Lecture 6](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-06.pdf) ·
+[Lecture 7](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-07.pdf) ·
+[Lecture 8](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-08.pdf) ·
+[Lecture 9](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-09.pdf) ·
+[Lecture 10](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-10.pdf) ·
+[Lecture 11](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-11.pdf) ·
+[Lecture 12](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-12.pdf)
+
+### Fourier analysis
+
+[Lecture 13](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-13.pdf) ·
+[Lecture 14](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-14.pdf) ·
+[Lecture 15](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-15.pdf) ·
+[Lecture 16](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT216/pdfs/slides/Lecture-16.pdf)
+
+[Browse the Summer 2025 slide folder on GitHub](https://github.com/emonhossainraihan/Lectures/tree/main/MAT216/pdfs/slides).
 
 ## Further explorations
 

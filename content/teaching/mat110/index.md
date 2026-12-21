@@ -37,3 +37,7 @@ MAT110 covers limits, derivatives, and their applications, followed by coordinat
 16. [Polar coordinates and coordinate transformations, continued](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT110/pdfs/notes/L-16.pdf)
 
 [Supplement on conic sections](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT110/pdfs/notes/Conics.pdf)
+
+## Additional examples
+
+[Lecture 2 additional worked examples (PDF)](https://raw.githubusercontent.com/emonhossainraihan/Lectures/main/MAT110/pdfs/examples/L-02-additional-examples.pdf)
