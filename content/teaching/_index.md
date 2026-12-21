@@ -1,6 +1,6 @@
 ---
 title: "Teaching"
-description: "Course notes, lecture slides, assignments, and practice problems from my mathematics teaching at BRAC University."
+description: "Mathematics courses I’ve taught at BRAC University, with lecture materials, past assessments, and recommended textbooks."
 ---
 
-I teach mathematics at BRAC University with an emphasis on geometric intuition and connections between ideas. Each course page links to lecture materials and any available past assessments. If you’re considering a thesis or project, see my [supervision topics](/supervision/).
+I teach mathematics at BRAC University with an emphasis on geometric intuition and connections between ideas. Browse the courses below for lecture materials, past assessments, or recommended textbooks. If you’re considering a thesis or project, see my [supervision topics](/supervision/).
