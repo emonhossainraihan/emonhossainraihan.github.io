@@ -1,12 +1,20 @@
 ---
 title: "Thesis and project supervision"
-description: "Reading paths and contact information for students interested in a thesis or project in Lie theory, differential geometry, or complex geometry."
+description: "Current student supervision and reading paths for thesis and project students interested in Lie theory, differential geometry, or complex geometry."
 hideMeta: true
 showToc: true
 math: false
 ---
 
 If you’d like me to supervise your thesis or project, tell me about your mathematical background, which topic interests you, and what questions you’d like to explore. You can start with the first reading in the area that interests you. [Email me at emon.hossain@bracu.ac.bd](mailto:emon.hossain@bracu.ac.bd?subject=Thesis%20or%20project%20supervision).
+
+## Current supervision
+
+### Jeniffer Samapti Chowdhury
+
+**Student ID** 24116003
+
+After teaching Jeniffer complex analysis, I assigned her a problem on Calabi–Yau manifolds and now supervise her work on it.
 
 ## Infinite-dimensional Lie algebras and mathematical physics
 
