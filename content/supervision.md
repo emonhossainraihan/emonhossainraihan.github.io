@@ -29,6 +29,8 @@ If you’re exploring a possible thesis or project, start with the first reading
 
 Ta-da! You’ve met the Virasoro algebra, one of the key algebraic structures in two-dimensional conformal field theory (CFT). We can explore its role in CFT in more depth as a project.
 
+**Further reading.** Purdue University’s [*Infinite Dimensional Lie Algebras and Applications* syllabus (PDF)](https://www.math.purdue.edu/~otsymbal/MA%2059500%20%28Spring%202025%29/MA59500_Syllabus.pdf) outlines graduate-level topics on Heisenberg, Virasoro, and Kac–Moody algebras and includes a list of references.
+
 ### Differential geometry
 
 - Start with Benoit Dionne’s [*Analysis on Manifolds*](https://openlibrary-repo.ecampusontario.ca/jspui/bitstream/123456789/2435/1/Benoit_Dionne_Analysis_on_Manifolds.pdf).
