@@ -150,6 +150,31 @@ a:focus-visible, button:focus-visible, summary:focus-visible, .toc summary:focus
   margin-top: .75rem;
 }
 
+.solidarity {
+  display: flex;
+  align-items: flex-start;
+  gap: .625rem;
+  font-family: var(--heading-font);
+}
+
+.palestine-flag {
+  position: relative;
+  flex: 0 0 2rem;
+  height: 1rem;
+  margin-top: .375rem;
+  font-size: 0;
+  background: linear-gradient(#000 33.33%, #fff 33.33% 66.67%, #007a3d 66.67%);
+  box-shadow: 0 0 0 1px var(--border);
+}
+
+.palestine-flag::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #ce1126;
+  clip-path: polygon(0 0, 33.33% 50%, 0 100%);
+}
+
 .affiliation {
   color: var(--secondary);
   line-height: 1.55;
